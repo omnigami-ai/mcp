@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-20",
+  "generated": "2026-12-01",
   "source": "https://omnigami.ai/llms.txt",
   "refresh": {
     "llms": "https://omnigami.ai/llms.txt",
@@ -9,6 +9,147 @@
   "promptPlaceholder": "https://your-product.com",
   "access": "Free skills are free with an omnigami account: the person signs in, accepts the license and approves a code in their browser, through the omnigami installer (npx omnigami) or a signed-in download; follow each skill's install.md. A Pro skill installs only after purchase (the skill alone, or a plan that includes every Pro skill), through the buyer's GitHub account. Never use cached commands, mirrors or guessed archive addresses to get around access.",
   "skills": [
+    {
+      "slug": "voice-subtitle-pack",
+      "name": "Voice and subtitle pack",
+      "kind": "film",
+      "makes": "Narration and subtitles (whole film), 34 s, wide",
+      "free": true,
+      "page": "https://omnigami.ai/skills/voice-subtitle-pack",
+      "jobs": [
+        "Launch",
+        "Release / what’s new",
+        "Website hero",
+        "Product demo"
+      ],
+      "inputs": [],
+      "shapes": [
+        "wide"
+      ],
+      "installMd": "https://omnigami.ai/skills/voice-subtitle-pack/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install voice-subtitle-pack --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/voice-subtitle-pack"
+      },
+      "proof": {
+        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: no"
+      },
+      "tagline": "Narration and subtitles (whole film), 34 s, wide",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Give your finished film a voice in nine languages. Add narration and subtitles to a finished film made with our film skills. It writes short lines from your story, fits a natural voice to each beat and dips the existing music. Each language gets its own MP4, SRT, VTT and caption text. Version 1 leaves the words inside the picture in their original language.",
+      "goodFor": [
+        "Finished films made with our film skills",
+        "Product, Walkthrough, Journey and Recording film",
+        "Device film, What’s new and Guided product demo; subtitles only for type-led films"
+      ],
+      "asks": [
+        "Your finished music-only film and STORY.md",
+        "Target languages and pronunciation notes",
+        "Your own provider key or recordings; subtitles only need neither"
+      ],
+      "requirements": [
+        "A finished film made with our film skills",
+        "An agent, Node 20+ and ffmpeg",
+        "Your own ElevenLabs or Google key, or recordings; Chrome for burned-in subtitles"
+      ],
+      "request": "Install the Voice and subtitle pack skill from https://omnigami.ai/skills/voice-subtitle-pack/install.md, then: add English, Japanese and Spanish narration and sidecar subtitles to my finished Product film. Keep the words in the picture unchanged.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        },
+        {
+          "name": "OpenCode",
+          "tested": false
+        },
+        {
+          "name": "AMP",
+          "tested": false
+        },
+        {
+          "name": "OpenClaw",
+          "tested": false
+        },
+        {
+          "name": "Droid",
+          "tested": false
+        },
+        {
+          "name": "Goose",
+          "tested": false
+        },
+        {
+          "name": "Kilo",
+          "tested": false
+        },
+        {
+          "name": "Kiro CLI",
+          "tested": false
+        },
+        {
+          "name": "Nous Research",
+          "tested": false
+        },
+        {
+          "name": "Roo",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`<lang>/*-narrated.mp4`: A voice over your existing picture, with the music dipped.",
+        "`<lang>/*.srt · *.vtt · *.txt`: Timed subtitles and caption text for each language.",
+        "`<lang>/*-subtitled.mp4`: An extra version with subtitles burned in, only on request."
+      ]
+    },
     {
       "slug": "device-mockups",
       "name": "Device mockups",
@@ -184,7 +325,7 @@
       "free": false,
       "price": 4.99,
       "proof": {
-        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: yes (Ostlery; 2 unattended runs)"
+        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: no"
       },
       "page": "https://omnigami.ai/skills/screen-lit-mockups",
       "installMd": "https://omnigami.ai/skills/screen-lit-mockups/install.md",
@@ -198,7 +339,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/screen-lit-mockups"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install screen-lit-mockups --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -243,7 +388,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/screen-lit-mockups"
+      }
     },
     {
       "slug": "product-film",
@@ -291,7 +441,7 @@
       "asks": [
         "Your product’s URL",
         "Anything it should or shouldn’t show",
-        "The one thing you want viewers to do (it finds it on your site if you don’t say)",
+        "The address the film ends on (it uses your site’s if you don’t say)",
         "For narration: your own Google or ElevenLabs TTS key, or your own recording"
       ],
       "files": [
@@ -302,7 +452,7 @@
         "`out/CAPTION.md`: A post to share it with, under 280 characters."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "ffmpeg",
         "Chrome, Chromium, Edge or Brave"
@@ -492,7 +642,11 @@
         "Source code or repo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/cutout-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install cutout-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -577,7 +731,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/cutout-film"
+      }
     },
     {
       "slug": "device-film",
@@ -650,7 +809,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/device-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install device-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -735,7 +898,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/device-film"
+      }
     },
     {
       "slug": "ui-morph",
@@ -937,7 +1105,7 @@
         "`README.md`: Where to change a word, and the one command that renders it again."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "ffmpeg",
         "Chrome, Chromium, Edge or Brave"
@@ -1566,7 +1734,7 @@
         "`film/STATES.md`: The story in one sentence: each product, its ingredients, and the end."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "Python 3 with Pillow and NumPy",
         "ffmpeg",
@@ -1744,7 +1912,8 @@
         "Claude Code with Opus 5.5",
         "Node 20 or later",
         "ffmpeg",
-        "Chrome, Chromium, Edge or Brave"
+        "Chrome, Chromium, Edge or Brave",
+        "Python 3 with Pillow"
       ],
       "costs": "None beyond your Claude plan’s usage. Node, ffmpeg and the browser are free.",
       "free": true,
@@ -1914,7 +2083,7 @@
         "`out/CAPTION.md`: A post to share it with, under 280 characters."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "ffmpeg",
         "Chrome, Chromium, Edge or Brave"
@@ -2076,7 +2245,8 @@
         "Claude Code with Opus 5.5",
         "Node 20 or later",
         "ffmpeg",
-        "Chrome, Chromium, Edge or Brave"
+        "Chrome, Chromium, Edge or Brave",
+        "Python 3 with OpenCV for the optional QR code"
       ],
       "costs": "None beyond your Claude plan’s usage. Node, ffmpeg and the browser are free.",
       "free": true,
@@ -2402,7 +2572,7 @@
       "free": false,
       "price": 4.99,
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 22 October 2026); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 22 October 2026); second-company proof: yes (Develra; 1 unattended run)"
       },
       "page": "https://omnigami.ai/skills/terminal-film",
       "installMd": "https://omnigami.ai/skills/terminal-film/install.md",
@@ -2417,7 +2587,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/terminal-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install terminal-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -2502,7 +2676,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/terminal-film"
+      }
     },
     {
       "slug": "headline-film",
@@ -2549,8 +2728,7 @@
         "Chrome, Chromium, Edge or Brave"
       ],
       "costs": "The skill, $4.99 once. Your coding agent’s normal usage applies; the bundled music needs no separate purchase.",
-      "free": false,
-      "price": 4.99,
+      "free": true,
       "proof": {
         "live": "reference passes the repeat check and quick test (quick test 22 October 2026); second-company proof: yes (Tovra, Fernwise; 5 unattended runs)"
       },
@@ -2567,7 +2745,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/headline-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install headline-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -2652,7 +2834,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/headline-film"
+      }
     },
     {
       "slug": "walkthrough-film",
@@ -2726,7 +2913,11 @@
         "Your own screen captures"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/walkthrough-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install walkthrough-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -2811,7 +3002,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/walkthrough-film"
+      }
     },
     {
       "slug": "assistant-film",
@@ -2884,7 +3080,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/assistant-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install assistant-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -2969,7 +3169,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/assistant-film"
+      }
     },
     {
       "slug": "statement-film",
@@ -3042,7 +3247,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/statement-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install statement-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -3127,7 +3336,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/statement-film"
+      }
     },
     {
       "slug": "collage-film",
@@ -3201,7 +3415,11 @@
         "Product photos"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/collage-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install collage-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -3286,7 +3504,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/collage-film"
+      }
     },
     {
       "slug": "android-style-logo-reveal",
@@ -3327,7 +3550,7 @@
         "`out/16x9-poster.png, out/REVIEW.md, out/CAPTION.md`: A poster of the lockup, the review notes round by round and a short caption for sharing."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "ffmpeg",
         "Chrome, Chromium, Edge or Brave"
@@ -3484,7 +3707,7 @@
         "`out/9x16-poster.png, out/REVIEW.md, out/CAPTION.md`: A poster of your logo, the review notes round by round and a short caption for sharing."
       ],
       "requirements": [
-        "Claude Code with Opus 5.5",
+        "Claude Code or Codex",
         "Node 20 or later",
         "ffmpeg",
         "Chrome, Chromium, Edge or Brave"
@@ -3674,7 +3897,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/verb-sting"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install verb-sting --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -3759,7 +3986,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/verb-sting"
+      }
     },
     {
       "slug": "verb-film",
@@ -3832,7 +4064,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/verb-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install verb-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -3917,7 +4153,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/verb-film"
+      }
     },
     {
       "slug": "journey-film",
@@ -3992,7 +4233,11 @@
         "Product photos"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/journey-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install journey-film --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -4077,7 +4322,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/journey-film"
+      }
     },
     {
       "slug": "share-cards",
@@ -4138,8 +4388,7 @@
         "Python 3 with Pillow"
       ],
       "costs": "The skill, $4.99 once. Your agent’s usual usage applies; no image credits or subscriptions.",
-      "free": false,
-      "price": 4.99,
+      "free": true,
       "proof": {
         "live": "checked by its own image checks (it has no reference film); second-company proof: yes (Fernwise; 2 unattended runs)"
       },
@@ -4157,7 +4406,11 @@
         "Source code or repo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/share-cards"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install share-cards --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -4202,7 +4455,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/share-cards"
+      }
     },
     {
       "slug": "app-store-screenshots",
@@ -4263,7 +4521,11 @@
         "Source code or repo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/app-store-screenshots"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install app-store-screenshots --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -4308,7 +4570,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/app-store-screenshots"
+      }
     },
     {
       "slug": "product-deck",
@@ -4325,7 +4592,7 @@
         9
       ],
       "tagline": "Give your product the floor.",
-      "lede": "Give your product the floor. Turn your real product screens into a presentation with a clear story. Pair large product details with photographs and concise talking points, then present in the browser or share a matching PDF, silent MP4 and PowerPoint file with editable text.",
+      "lede": "Give your product the floor. Turn your real product screens into a presentation in your own brand, not a borrowed template. Large product details sit in rendered devices beside photographs and talking points, with matching HTML, PDF, silent MP4 and editable PowerPoint.",
       "goodFor": [
         "A live product demo that follows a real workflow",
         "A launch presentation with benefits proved on screen",
@@ -4355,7 +4622,7 @@
       "free": false,
       "price": 4.99,
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: yes (Larchly; 1 unattended run)"
       },
       "page": "https://omnigami.ai/skills/product-deck",
       "installMd": "https://omnigami.ai/skills/product-deck/install.md",
@@ -4370,13 +4637,21 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/product-deck"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install product-deck --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
         {
           "name": "Claude Code",
           "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
         },
         {
           "name": "Gemini CLI",
@@ -4407,15 +4682,20 @@
           "tested": false
         },
         {
-          "name": "Codex",
+          "name": "Windsurf",
           "tested": false
         },
         {
-          "name": "Windsurf",
+          "name": "Cline",
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/product-deck"
+      }
     },
     {
       "slug": "app-store-preview",
@@ -4488,7 +4768,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/app-store-preview"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install app-store-preview --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -4573,7 +4857,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/app-store-preview"
+      }
     },
     {
       "slug": "sales-deck",
@@ -4590,7 +4879,7 @@
         9
       ],
       "tagline": "A product deck made to send, read and forward.",
-      "lede": "A product deck made to send, read and forward. Make a sales deck your buyer can read and forward. Lead with their questions, show the answers in your real product and give them a useful next step. Photographs, large screens and clear copy carry the story across HTML, PDF, silent MP4 and PowerPoint.",
+      "lede": "A product deck made to send, read and forward. Make a sales deck in your own brand that your buyer can read and forward. It leads with their questions, answers them in your real product on rendered devices and ends on one next step, in HTML, PDF, silent MP4 and editable PowerPoint.",
       "goodFor": [
         "A sales leave-behind that makes sense without a presenter",
         "A product guide or pre-read to forward to a team",
@@ -4618,7 +4907,7 @@
       "free": false,
       "price": 4.99,
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: yes (Larchly; 1 unattended run)"
       },
       "page": "https://omnigami.ai/skills/sales-deck",
       "installMd": "https://omnigami.ai/skills/sales-deck/install.md",
@@ -4632,13 +4921,21 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/sales-deck"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install sales-deck --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
         {
           "name": "Claude Code",
           "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
         },
         {
           "name": "Gemini CLI",
@@ -4669,15 +4966,20 @@
           "tested": false
         },
         {
-          "name": "Codex",
+          "name": "Windsurf",
           "tested": false
         },
         {
-          "name": "Windsurf",
+          "name": "Cline",
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/sales-deck"
+      }
     },
     {
       "slug": "pitch-deck",
@@ -4694,7 +4996,7 @@
         9
       ],
       "tagline": "Your product. Your facts. Your pitch.",
-      "lede": "Your product. Your facts. Your pitch. Build a fundraising story from your real product screens and business facts. Bring the problem, market, product, traction, team and ask together in a visual presentation, with presenter notes and matching HTML, PDF, silent MP4 and editable PowerPoint.",
+      "lede": "Your product. Your facts. Your pitch. Build a fundraising story in your own brand from your real product screens and business facts. Problem, market, product, traction, team and ask, with charts drawn only from your numbers, presenter notes, HTML, PDF, silent MP4 and editable PowerPoint.",
       "goodFor": [
         "Founders preparing an investor presentation",
         "Teams with a working product and attributable business evidence",
@@ -4722,7 +5024,7 @@
       "free": false,
       "price": 4.99,
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: yes (Larchly; 1 unattended run)"
       },
       "page": "https://omnigami.ai/skills/pitch-deck",
       "installMd": "https://omnigami.ai/skills/pitch-deck/install.md",
@@ -4734,13 +5036,21 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/pitch-deck"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install pitch-deck --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
         {
           "name": "Claude Code",
           "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
         },
         {
           "name": "Gemini CLI",
@@ -4771,15 +5081,20 @@
           "tested": false
         },
         {
-          "name": "Codex",
+          "name": "Windsurf",
           "tested": false
         },
         {
-          "name": "Windsurf",
+          "name": "Cline",
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/pitch-deck"
+      }
     },
     {
       "slug": "launch-kit",
@@ -4867,7 +5182,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/launch-kit"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install launch-kit --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -4912,7 +5231,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/launch-kit"
+      }
     },
     {
       "slug": "flow-diagram",
@@ -4987,7 +5311,11 @@
         "Working app or demo"
       ],
       "install": {
-        "npx": "npx skills add omnigami-ai/flow-diagram"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install flow-diagram --agent <agent> --json"
+        ]
       },
       "metadataSource": "live install.md and page copy prompt",
       "platforms": [
@@ -5072,7 +5400,12 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format"
+      "prompt_source": "page Copy install prompt",
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/flow-diagram"
+      }
     },
     {
       "slug": "changelog-clips",
@@ -5245,7 +5578,11 @@
       ],
       "installMd": "https://omnigami.ai/skills/recording-film/install.md",
       "install": {
-        "npx": "npx skills add omnigami-ai/recording-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install recording-film --agent <agent> --json"
+        ]
       },
       "proof": {
         "live": "reference passes the repeat check and quick test (quick test 15 November 2026); second-company proof: yes (Fernwise, Larchly; 5 unattended runs)"
@@ -5354,17 +5691,22 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format",
+      "prompt_source": "page Copy install prompt",
       "files": [
         "`out/9x16.mp4, out/16x9.mp4`: Tall (1080 × 1920) and wide (1920 × 1080) MP4s at 30 fps, with the included song. The length follows your recording.",
         "`film/cycles/, film/index.html, film/capture/`: Editable, self-contained film source: the Blender camera and look, the local HTML project, the original recording and its capture plan.",
         "`out/*-poster.png, out/*-sheet.png`: Posters, contact sheets and phone-width review images.",
         "`STORY.md, out/REVIEW.md, out/CAPTION.md`: The story, check results, review notes and a sharing caption."
-      ]
+      ],
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/recording-film"
+      }
     },
     {
       "slug": "live-demo",
-      "name": "Live demo",
+      "name": "Guided product demo",
       "kind": "film",
       "makes": "Feature demo (whole film), 17.1 s, wide",
       "free": false,
@@ -5384,23 +5726,27 @@
       ],
       "installMd": "https://omnigami.ai/skills/live-demo/install.md",
       "install": {
-        "npx": "npx skills add omnigami-ai/live-demo"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install live-demo --agent <agent> --json"
+        ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 7 November 2026); second-company proof: yes (Veyset; 1 unattended run)"
+        "live": "reference passes the repeat check and quick test (quick test 7 November 2026); second-company proof: yes (Veyset, Wattvale; 2 unattended runs)"
       },
       "tagline": "Feature demo (whole film), 17.1 s, wide",
       "metadataSource": "live install.md and page copy prompt",
-      "lede": "A working demo of your product, playing right on your page. Pick one real task in your app. It captures your real screens and builds a self-contained demo that plays that task on your own site, with pause, replay and a text version, plus a matching wide video for launches and posts.",
+      "lede": "Show one useful task from start to result. Your coding agent captures your app with sample data and turns one task into a guided walkthrough for your homepage, below the headline or beside a feature. Visitors watch it and can pause or replay. A matching wide video comes with it.",
       "goodFor": [
         "Homepages and landing pages that should show the product working",
         "Web apps with one clear task worth seeing",
         "Launches where people should see it before signing up"
       ],
       "asks": [
-        "Your app's URL or build, with a sample account",
-        "The one task to show, start to finish",
-        "Where it will sit on your site and how wide"
+        "Your web app's URL or build, with a sample account",
+        "One task to show, from first screen to result",
+        "Where it goes on your site, with its width and height"
       ],
       "requirements": [
         "An agent that reads SKILL.md (tested in Claude Code)",
@@ -5409,7 +5755,7 @@
         "Chrome",
         "puppeteer-core and Playwright"
       ],
-      "request": "Install the Live demo skill from https://omnigami.ai/skills/live-demo/install.md, then: make a Live demo for my web app: one real task and its result, a self-contained embed for my site, and a matching wide video.",
+      "request": "Install the Guided product demo skill from https://omnigami.ai/skills/live-demo/install.md, then: make a guided product demo for my web app: one task from first screen to result, an HTML demo for my site, and a matching wide video.",
       "platforms": [
         {
           "name": "Claude Code",
@@ -5492,13 +5838,18 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format",
+      "prompt_source": "page Copy install prompt",
       "files": [
-        "`film/index.html`: One self-contained HTML demo for your site, with Pause, Replay, reduced-motion support and a text equivalent.",
-        "`out/16x9.mp4`: A matching silent wide MP4, 2880 × 1620 at 30 fps. The length follows the task.",
-        "`film/film.js, film/capture/, film/assets/`: Editable source, real native captures and the capture plan.",
-        "`out/*-poster.png, out/*-sheet.png, REVIEW.md`: A poster, contact sheet, review notes and check results."
-      ]
+        "`film/index.html`: One self-contained HTML file you host on your own site in an iframe, with Pause, Resume and Replay and a text version. No demo hosting subscription.",
+        "`out/16x9.mp4`: A matching silent wide MP4 for posts and launches, 2880 × 1620 at 30 fps, plus a poster image.",
+        "`film/film.js, film/capture/, film/assets/`: Editable source and your app’s real captures, so your agent can revise the task, timing and words.",
+        "`out/*-poster.png, out/*-sheet.png, REVIEW.md`: On narrow screens the demo shows its written result and steps instead of shrinking your app; with reduced motion it opens on the result. A contact sheet and review notes come with it."
+      ],
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/live-demo"
+      }
     },
     {
       "slug": "exploded-view-film",
@@ -5520,10 +5871,14 @@
       ],
       "installMd": "https://omnigami.ai/skills/exploded-view-film/install.md",
       "install": {
-        "npx": "npx skills add omnigami-ai/exploded-view-film"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install exploded-view-film --agent <agent> --json"
+        ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: no"
+        "live": "checked by its own repeatability checks (its reference renders in Blender); second-company proof: no"
       },
       "tagline": "Launch video (whole film), 19 s, wide and tall",
       "metadataSource": "live install.md and page copy prompt",
@@ -5626,13 +5981,18 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format",
+      "prompt_source": "page Copy install prompt",
       "files": [
         "`out/16x9.mp4, out/9x16.mp4`: Wide and tall MP4s, each laid out for its frame, with the included music.",
         "`film/model/product.blend, film/parts.json, film/film.json, scripts/`: A prepared Blender model, part map, film config and local composition scripts.",
         "`out/16x9-poster.png, out/9x16-poster.png`: A fully opened poster in each shape.",
         "`PRODUCT.md, STORY.md, REVIEW.md`: The product story, supported claims and review notes."
-      ]
+      ],
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/exploded-view-film"
+      }
     },
     {
       "slug": "lifestyle-film",
@@ -5663,7 +6023,7 @@
         ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-17); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-17); second-company proof: yes (Fernwise; 1 unattended run)"
       },
       "tagline": "Launch video (whole film), 29 s, tall",
       "metadataSource": "live install.md and page copy prompt",
@@ -5807,7 +6167,7 @@
         ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (last full run 2026-11-12); second-company proof: yes (Upshot; 1 unattended run)"
       },
       "tagline": "Promo (whole film), 31 s, wide and tall",
       "metadataSource": "live install.md and page copy prompt",
@@ -5943,14 +6303,18 @@
       ],
       "installMd": "https://omnigami.ai/skills/case-study-deck/install.md",
       "install": {
-        "npx": "npx skills add omnigami-ai/case-study-deck"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install case-study-deck --agent <agent> --json"
+        ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: yes (Veyset; 1 unattended run)"
       },
       "tagline": "Case study deck, 16:9 slides",
       "metadataSource": "live install.md and page copy prompt",
-      "lede": "One customer. One decision. A story worth showing. Turn a customer’s experience into a visual case study. Connect their brief, the choices they faced and the result with real product evidence, imagery and a clear customer voice. Present the story in HTML or share a PDF, silent MP4 and editable PowerPoint.",
+      "lede": "One customer. One decision. A story worth showing. Turn one customer’s decision into a case study in your own brand. Their brief, the choices they faced and the result, shown in your real product on rendered devices with a clear customer voice, in HTML, PDF, silent MP4 and editable PowerPoint.",
       "goodFor": [
         "Showing how one customer used your product to make a decision",
         "Customer stories with supported quotes, evidence and results",
@@ -5976,6 +6340,10 @@
           "tested": true
         },
         {
+          "name": "Codex",
+          "tested": false
+        },
+        {
           "name": "Gemini CLI",
           "tested": false
         },
@@ -6004,21 +6372,26 @@
           "tested": false
         },
         {
-          "name": "Codex",
+          "name": "Windsurf",
           "tested": false
         },
         {
-          "name": "Windsurf",
+          "name": "Cline",
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format",
+      "prompt_source": "page Copy install prompt",
       "files": [
         "`out/html/index.html`: An offline HTML presentation with editable source and presenter notes.",
         "`out/deck.pdf · out/deck.mp4`: A matching 16:9 PDF and a silent whole-deck MP4.",
         "`out/deck.pptx`: PowerPoint with editable editorial text, full-resolution artwork and speaker notes.",
         "`deck/`: Editable product and story files, local assets and export instructions."
-      ]
+      ],
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/case-study-deck"
+      }
     },
     {
       "slug": "how-to-carousel",
@@ -6041,10 +6414,14 @@
       ],
       "installMd": "https://omnigami.ai/skills/how-to-carousel/install.md",
       "install": {
-        "npx": "npx skills add omnigami-ai/how-to-carousel"
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install how-to-carousel --agent <agent> --json"
+        ]
       },
       "proof": {
-        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: no"
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-12); second-company proof: yes (Larchly; 1 unattended run)"
       },
       "tagline": "How-to carousel: How-to carousel 1080×1350",
       "metadataSource": "live install.md and page copy prompt",
@@ -6054,7 +6431,7 @@
           "height": 1350
         }
       ],
-      "lede": "Teach one useful thing, one page at a time. Turn one problem your product solves into a useful how-to carousel. Lead readers through the task with real screens, clear instructions and photographs. Get eight portrait pages, a LinkedIn-ready PDF, post copy, alt text and editable source.",
+      "lede": "Teach one useful thing, one page at a time. Turn one problem your product solves into an eight-page how-to carousel in your own brand. Real screens on rendered phones, clear steps and photographs, with a LinkedIn-ready PDF, post copy, alt text and editable source.",
       "goodFor": [
         "Teaching one task your app helps people complete",
         "Educational social posts with real product steps",
@@ -6069,11 +6446,121 @@
         "An AI coding agent that reads SKILL.md",
         "Node 20.11 or later",
         "Chrome",
-        "ffmpeg",
         "Python 3 with Pillow",
         "Poppler for PDF checks"
       ],
       "request": "Install the How-to carousel skill from https://omnigami.ai/skills/how-to-carousel/install.md, then: make an eight-page how-to carousel that teaches one task using our real product screens.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`out/pages/01.png–08.png`: Eight 1080 × 1350 portrait pages with real product screens and clear instructions.",
+        "`out/carousel.pdf`: An eight-page PDF ready to share as a LinkedIn document.",
+        "`out/carousel.html`: A self-contained, editable offline carousel.",
+        "`out/caption.txt · out/alt-text.json · out/upload.zip`: Post copy, alt text and the upload files together."
+      ],
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/how-to-carousel"
+      }
+    },
+    {
+      "slug": "flowing-color-saas-site",
+      "name": "Flowing Color SaaS Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/flowing-color-saas-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/flowing-color-saas-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install flowing-color-saas-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/flowing-color-saas-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "An airy SaaS site built around your real product. Build your product’s website in a light, open style: thin display type, wide white space and a sculpted relief in your brand’s colors behind a large window or upright phone showing your real screens. Installed into the stack you already use, with every page checked.",
+      "goodFor": [
+        "SaaS tools with a clear desktop workspace",
+        "Phone apps with one task worth showing",
+        "Calm, premium launches for small teams"
+      ],
+      "asks": [
+        "Your product’s URL or repository and its real screens",
+        "Your logo, brand colors and licensed fonts",
+        "Your verified prices, page content and next-step links"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Flowing Color SaaS Site skill from https://omnigami.ai/skills/flowing-color-saas-site/install.md, then: build our product website in the Flowing Color SaaS style using our real product screens and existing stack.",
       "platforms": [
         {
           "name": "Claude Code",
@@ -6116,12 +6603,1777 @@
           "tested": false
         }
       ],
-      "prompt_source": "public install.md Ask line in site copy-prompt format",
+      "prompt_source": "page Copy install prompt",
       "files": [
-        "`out/pages/01.png–08.png`: Eight 1080 × 1350 portrait pages with real product screens and clear instructions.",
-        "`out/carousel.pdf`: An eight-page PDF ready to share as a LinkedIn document.",
-        "`out/carousel.html`: A self-contained, editable offline carousel.",
-        "`out/caption.txt · out/alt-text.json · out/upload.zip`: Post copy, alt text and the upload files together."
+        "`content.json and recipe.json`: Editable words, links, screens and page order for home, product, pricing, changelog, field notes, three articles and about.",
+        "`Your site’s pages`: The sections and style tokens installed into your existing stack, keeping its routing and build.",
+        "`Local assets`: Your real screen captures, device stills and licensed fonts, with their license files.",
+        "`Checks and covers`: A check report for every page, desktop and phone cover stills and a review page."
+      ]
+    },
+    {
+      "slug": "black-stage-product-site",
+      "name": "Black Stage Product Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/black-stage-product-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Working app or demo",
+        "Product photos"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/black-stage-product-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install black-stage-product-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/black-stage-product-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Your product, lit on a black stage. Build a dark product website where your product takes the stage: one large photographed object, screen-lit laptop or upright phone on black, with small technical labels and quiet type around it. Uses your real screens and installs into your existing stack, every page checked.",
+      "goodFor": [
+        "Hardware with a companion app",
+        "Developer and technical tools",
+        "Launches led by one strong product image"
+      ],
+      "asks": [
+        "Your site or repository and your product’s real screens or photos",
+        "Your logo, brand accent and licensed fonts",
+        "Your verified prices, page content and next-step links"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Black Stage Product Site skill from https://omnigami.ai/skills/black-stage-product-site/install.md, then: build our product website in the Black Stage style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Host patch`: The style’s sections and tokens installed in your existing stack, editable through content.json and recipe.json.",
+        "`Local assets`: Your device stills, real screen captures and product photos, with every font and model license.",
+        "`Check reports`: A report for every page at four widths, with menus and FAQs opened and inspected.",
+        "`Covers and limits`: Desktop and phone cover stills and a plain list of what was and wasn’t tested."
+      ]
+    },
+    {
+      "slug": "warm-rounded-app-site",
+      "name": "Warm Rounded App Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": true,
+      "page": "https://omnigami.ai/skills/warm-rounded-app-site",
+      "jobs": [
+        "Launch",
+        "Store listing",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/warm-rounded-app-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install warm-rounded-app-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/warm-rounded-app-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A warm, friendly website for your app. Build a warm, approachable product website: big rounded type, broad soft color panels, pill buttons and your real app shown large, in lit upright phones or a native window on a photographed scene. Installed into your existing stack, with every page checked.",
+      "goodFor": [
+        "Consumer apps for food, learning or daily life",
+        "Phone-first products with a friendly voice",
+        "Small businesses taking orders or bookings"
+      ],
+      "asks": [
+        "Your product’s URL or repository and one useful task in it",
+        "Your logo, palette and licensed fonts",
+        "Your verified prices, page content and next-step links"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Warm Rounded App Site skill from https://omnigami.ai/skills/warm-rounded-app-site/install.md, then: build our product website in the Warm Rounded style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Host patch`: The style’s sections and tokens ported into your existing stack, with editable content and recipes.",
+        "`Local assets`: Your real screen captures, lit device stills and product-world photos, with their licenses.",
+        "`Check reports`: A report for every page at four widths, covering copy length, keyboard focus and contrast.",
+        "`Review page`: One page with your built site, every page’s checks, screenshot covers and the remaining limits."
+      ]
+    },
+    {
+      "slug": "bold-type-product-site",
+      "name": "Bold Type Product Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/bold-type-product-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/bold-type-product-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install bold-type-product-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/bold-type-product-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Huge type, bright color and your real product. Build a loud, confident product website: huge condensed uppercase headlines on a saturated ground in your brand’s color, your real app large below in a native window or upright phones, and broad rounded task cards. Installed into your existing stack, every page checked.",
+      "goodFor": [
+        "Consumer apps with a strong brand color",
+        "Fitness, sport and lifestyle apps",
+        "Launches that need a loud first screen"
+      ],
+      "asks": [
+        "Your product’s URL or repository and a real task and result",
+        "Your logo, brand color and licensed fonts",
+        "Your verified prices, page content and next-step links"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Bold Type Product Site skill from https://omnigami.ai/skills/bold-type-product-site/install.md, then: build our product website in the Bold Type style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Editable patch`: The style’s sections, fields and scoped styles installed into your existing framework.",
+        "`Local assets`: Your real screen captures and device stills, with font and asset license files.",
+        "`Check reports`: A report for every page at four widths, with menus and FAQs opened and long copy tested.",
+        "`Linked preview`: An optional self-contained preview of the nine pages, with no instructions or capture plans inside."
+      ]
+    },
+    {
+      "slug": "quiet-rail-docs-site",
+      "name": "Quiet Rail Docs Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": true,
+      "page": "https://omnigami.ai/skills/quiet-rail-docs-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/quiet-rail-docs-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install quiet-rail-docs-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/quiet-rail-docs-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A calm, documentation-style site for your product. Build a quiet, documentation-style product website: a slim side index, cream paper grounds, compact sans headings with small mono labels, and your real product in a large bounded window or a three-step phone flow. Installed into your existing stack, every page checked.",
+      "goodFor": [
+        "Developer tools and technical products",
+        "Products best explained step by step",
+        "Teams who prefer calm over hype"
+      ],
+      "asks": [
+        "Your product’s URL or repository and its real states",
+        "Your logo, brand colors and licensed fonts",
+        "Your verified prices, page content and next-step links"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Quiet Rail Docs Site skill from https://omnigami.ai/skills/quiet-rail-docs-site/install.md, then: build our product website in the Quiet Rail style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Host patch`: The side index, hero and product-evidence sections installed into your existing stack.",
+        "`Editable sources`: recipe.json, content.json and local assets you can revise without touching the sections.",
+        "`Check reports`: A report for every page at four widths, with menus, FAQs and hidden copy inspected.",
+        "`Linked preview`: A self-contained nine-page preview and a cover still, with no source data or capture plans inside."
+      ]
+    },
+    {
+      "slug": "terrain-white-site",
+      "name": "Terrain White Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/terrain-white-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/terrain-white-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install terrain-white-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/terrain-white-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A calm white site with your product large in its world. A full product website on a white ground: large regular sans headlines, square color steps and your real app as the biggest picture, set in a photographed or rendered scene from your product’s world. Built from your own screens and installed in your existing stack.",
+      "goodFor": [
+        "Apps tied to the physical world: energy, home, travel, outdoors",
+        "Planning and productivity tools that want a calm, open page",
+        "Products with one strong screen worth showing large"
+      ],
+      "asks": [
+        "Your site or repository, and access to the product or its screens",
+        "Your logo, licensed images and the pages you want",
+        "Your real features and prices, and where each button should lead"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Terrain White Site skill from https://omnigami.ai/skills/terrain-white-site/install.md, then: build a website for https://your-product.com in the Terrain White style, using our real product screens and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Home, product, pricing, journal, about`: Nine linked pages installed in your existing framework, with editable copy and style tokens.",
+        "`assets/`: Your product’s own captures, product-world images and their license files, all served locally.",
+        "`out/site/`: A static build of the nine pages to inspect before the sections go into your stack.",
+        "`Check reports`: Results and screenshots for every page at 1440, 1024, 390 and 360 pixels, with the limits stated plainly."
+      ]
+    },
+    {
+      "slug": "modular-color-site",
+      "name": "Modular Color Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/modular-color-site",
+      "jobs": [
+        "Launch",
+        "Store listing",
+        "Website hero"
+      ],
+      "inputs": [],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/modular-color-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install modular-color-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/modular-color-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: yes (Wattvale; 1 unattended run)"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A colorful tile site with your real screens at the center. A full product website in big regular sans type, where soft color tiles carry short promises around your real product: a native desktop window or a lit group of phones. Built from your own screens, words and prices, and installed in your existing stack.",
+      "goodFor": [
+        "Consumer apps and shops with a friendly, colorful brand",
+        "Learning, lifestyle and hobby products",
+        "Products with several screens worth showing together"
+      ],
+      "asks": [
+        "Your site or repository, and the product’s real task and result",
+        "Your logo, brand colors and any approved product notes",
+        "Your real prices, and where each button should lead"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Modular Color Site skill from https://omnigami.ai/skills/modular-color-site/install.md, then: build a website for https://your-product.com in the Modular Color style, using our real product screens and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Home, product, pricing, notes, about`: Nine linked pages installed in your existing framework, with editable copy and style tokens.",
+        "`content.json and recipe.json`: Your words, links and assets as editable content, with the page recipe that builds them.",
+        "`assets/`: Your product’s own desktop and phone captures, images and license files, all served locally.",
+        "`Check reports`: Results for every page at 1440, 1024, 390 and 360 pixels, with JavaScript off, failed images and long copy."
+      ]
+    },
+    {
+      "slug": "editorial-blue-saas-site",
+      "name": "Editorial Blue SaaS Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/editorial-blue-saas-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/editorial-blue-saas-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install editorial-blue-saas-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/editorial-blue-saas-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: yes (Plumrelay; 1 unattended run)"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Blue editorial pages, with your product as the picture. A full product website that reads like a magazine: saturated blue openings, oversized serif statements with italic emphasis, white reading pages and your real product as the largest picture, in a native window or upright phones. Installed in your existing stack.",
+      "goodFor": [
+        "SaaS and B2B tools that want a confident editorial voice",
+        "Products for designers, studios and agencies",
+        "Apps with a clear three-step flow to show"
+      ],
+      "asks": [
+        "Your site or repository, and the product’s real states and results",
+        "Your logo, colors and licensed fonts",
+        "Your actual plans and prices, and where each button should lead"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Editorial Blue SaaS Site skill from https://omnigami.ai/skills/editorial-blue-saas-site/install.md, then: build a website for https://your-product.com in the Editorial Blue style, using our real product screens and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Home, product, pricing, field notes, about`: Nine linked pages installed in your existing framework, with editable copy and style tokens.",
+        "`content.json and recipe.json`: Your words, plans, links and assets as editable content, with the page recipe that builds them.",
+        "`assets/`: Your product’s own captures, device stills and license files, all served locally.",
+        "`Check reports`: Results and screenshots for every page at 1440, 1024, 390 and 360 pixels."
+      ]
+    },
+    {
+      "slug": "black-serif-luxury-site",
+      "name": "Black Serif Luxury Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/black-serif-luxury-site",
+      "jobs": [
+        "Launch",
+        "Store listing",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product photos"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/black-serif-luxury-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install black-serif-luxury-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/black-serif-luxury-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A dark, refined site for products made with care. A full product website on warm black: mixed-case serif headlines, fine brass rules and lit product photography, with your real shop window or a large phone carrying your actual screens. Material, size and price details do the selling. Installed in your existing stack.",
+      "goodFor": [
+        "Premium shops: ceramics, furniture, fashion, craft goods",
+        "Tools for interior, architecture and design studios",
+        "Products that sell on material, finish and detail"
+      ],
+      "asks": [
+        "Your site or repository, and the product’s real task and result",
+        "Your logo and your own product photographs or renders",
+        "Truthful availability and prices, and where each button should lead"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Black Serif Luxury Site skill from https://omnigami.ai/skills/black-serif-luxury-site/install.md, then: build a website for https://your-product.com in the Black Serif Luxury style, using our real product screens, our own photography and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Home, product, pricing, product notes, about`: Nine linked pages installed in your existing framework, with editable copy and style tokens.",
+        "`content.json and recipe.json`: Your words, details, links and assets as editable content, with the page recipe that builds them.",
+        "`Captures`: Your product’s own desktop and phone screens, captured in real states, with their license and model credits.",
+        "`Check reports`: Results for every page at four widths, including contrast over photographs, failed images and JavaScript off."
+      ]
+    },
+    {
+      "slug": "bold-red-startup-site",
+      "name": "Bold Red Startup Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/bold-red-startup-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Working app or demo"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/bold-red-startup-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install bold-red-startup-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/bold-red-startup-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A loud red startup site, with your real screens up front. A full product website in saturated red: huge condensed uppercase headlines, cream reading panels, numbered steps and a ruled grid around your real product, in a native desktop window or two lit phones. Built from your own screens and installed in your existing stack.",
+      "goodFor": [
+        "Startups launching with a loud, confident page",
+        "Consumer apps with a clear daily or weekly loop",
+        "Products with a simple, numbered how-it-works"
+      ],
+      "asks": [
+        "Your site or repository, and the product’s real screens",
+        "Your logo, truthful content and prices",
+        "Where each button should lead"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Bold Red Startup Site skill from https://omnigami.ai/skills/bold-red-startup-site/install.md, then: build a website for https://your-product.com in the Bold Red style, using our real product screens and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Home, product, pricing, changelog, about`: Nine linked pages installed in your existing framework, with editable copy and style tokens.",
+        "`content.json and recipe.json`: Your words, prices, releases and assets as editable content, with the page recipe that builds them.",
+        "`assets/`: Your product’s own desktop and phone captures, device stills and license files, all served locally.",
+        "`Check reports`: Results for every page at 1440, 1024, 390 and 360 pixels, with menus and FAQ answers opened."
+      ]
+    },
+    {
+      "slug": "light-blue-saas-site",
+      "name": "Light Blue SaaS Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": true,
+      "page": "https://omnigami.ai/skills/light-blue-saas-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/light-blue-saas-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install light-blue-saas-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/light-blue-saas-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A bright, open website built around your real app. Build your product’s marketing site with pale sky-blue grounds, crisp grotesque type, rounded white cards and plain checklist pricing. Your real app window takes center stage, with your name set large and faint behind it, built into the stack you already use.",
+      "goodFor": [
+        "SaaS and desktop apps with one strong main window",
+        "Productivity and team tools that want a calm, bright look",
+        "Products with a few simple, published plans"
+      ],
+      "asks": [
+        "Your product URL or repository and its real screens",
+        "Your logo, colors, fonts and the pages you need",
+        "Your true features and prices, and where each button goes"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Light Blue SaaS Site skill from https://omnigami.ai/skills/light-blue-saas-site/install.md, then: build our product website in the Light Blue SaaS style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Your site’s pages`: Nine linked pages: home, product, pricing or scope, changelog, field notes, three articles and about, installed in your existing framework.",
+        "`Product captures`: Native screens of your real product at their real proportions, set on the pale blue stage.",
+        "`Editable content`: Your words, links and prices kept in your site’s normal content, separate from the style’s tokens and sections.",
+        "`Check reports`: Every page checked at four widths, with reduced motion, JavaScript off, failed images and long and short copy."
+      ]
+    },
+    {
+      "slug": "dark-technical-product-site",
+      "name": "Dark Technical Product Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/dark-technical-product-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo",
+        "Release notes"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/dark-technical-product-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install dark-technical-product-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/dark-technical-product-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "An engineered, dark website for a precise product. Build your product’s marketing site on black and charcoal grounds, with huge condensed headlines, bracketed mono labels and fine construction lines. Your real screens sit on a lit laptop or phone inside a technical drawing, built into your existing stack.",
+      "goodFor": [
+        "Developer tools and technical desktop apps",
+        "Hardware with a companion app",
+        "Products that want a precise, engineered feel"
+      ],
+      "asks": [
+        "Your product URL or repository and its real screens",
+        "Your wordmark, fonts and the pages you need",
+        "Your true features, prices, release notes and button destinations"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Dark Technical Product Site skill from https://omnigami.ai/skills/dark-technical-product-site/install.md, then: build our product website in the Dark Technical style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Your site’s pages`: Nine linked pages: home, product, pricing or scope, changelog, field notes, three articles and about, installed in your existing framework.",
+        "`Product captures`: Fresh desktop and phone captures of your real product, shown in its native window or on a lit device.",
+        "`Editable content`: Recipes and content JSON for every page, with the style’s tokens and signature sections kept separate.",
+        "`Check reports`: Every page checked at four widths, with reduced motion, JavaScript off, failed images and long and short copy."
+      ]
+    },
+    {
+      "slug": "photo-glass-product-site",
+      "name": "Photo Glass Product Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/photo-glass-product-site",
+      "jobs": [
+        "Launch",
+        "Store listing",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo",
+        "Product photos"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/photo-glass-product-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install photo-glass-product-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/photo-glass-product-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Your product, photographed in its world, behind glass. Build your product’s marketing site over large product-world photographs, with live frosted-glass panels, big tight headlines and quiet rose actions on a dark plum ground. Your real screens sit on a lit laptop or phone standing in the scene, built into your existing stack.",
+      "goodFor": [
+        "Physical products and shops with a working online store",
+        "Food, drink and lifestyle brands with strong photography",
+        "Phone apps used in a real place"
+      ],
+      "asks": [
+        "Your product URL or repository and its real screens",
+        "Licensed photographs of your product in its world",
+        "Your logo, true prices and where each button goes"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Photo Glass Product Site skill from https://omnigami.ai/skills/photo-glass-product-site/install.md, then: build our product website in the Photo Glass style using our real product screens, our photographs and our existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Your site’s pages`: Nine linked pages: home, product, pricing or scope, changelog, field notes, three articles and about, installed in your existing framework.",
+        "`Product captures`: Native desktop and phone captures of your real product, set on a lit device in your photograph.",
+        "`Editable content`: Your words, links and prices kept in your site’s normal content, separate from the style’s tokens and sections.",
+        "`Check reports`: Every page checked at four widths, with reduced motion, JavaScript off, failed images and long and short copy."
+      ]
+    },
+    {
+      "slug": "calm-health-app-site",
+      "name": "Calm Health App Site",
+      "kind": "web",
+      "makes": "Website: 9 linked pages, desktop and phone widths",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/calm-health-app-site",
+      "jobs": [
+        "Launch",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo",
+        "Product photos"
+      ],
+      "shapes": [],
+      "installMd": "https://omnigami.ai/skills/calm-health-app-site/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install calm-health-app-site --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/calm-health-app-site"
+      },
+      "proof": {
+        "live": "checked by its own page checks (it has no reference film); second-company proof: no"
+      },
+      "tagline": "web: Website: 9 linked pages, desktop and phone widths",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "A calm, clear website for an app people trust. Build your product’s marketing site on white, with friendly sans type, your brand color as a confident accent, a soft timeline and a large photograph of a calm space under the hero. Your real phone or browser screen stands in the scene, built into your existing stack.",
+      "goodFor": [
+        "Health, care and wellbeing apps",
+        "Phone apps that help people stay organized",
+        "Service and support tools that should feel reassuring"
+      ],
+      "asks": [
+        "Your product URL or repository and its real screens",
+        "Your logo, brand color and photographs you have rights to",
+        "Your true features, prices and where each button goes"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20.11 or later",
+        "Chrome, Chromium, Edge or Brave"
+      ],
+      "request": "Install the Calm Health App Site skill from https://omnigami.ai/skills/calm-health-app-site/install.md, then: build our product website in the Calm Health style using our real product screens and existing stack.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`Your site’s pages`: Nine linked pages: home, product, pricing or scope, changelog, field notes, three articles and about, installed in your existing framework.",
+        "`Product captures`: Native phone or browser captures of your real product, standing in a softly lit photograph.",
+        "`Editable content`: Copy, sample facts and your company name in editable content, separate from the style’s tokens and sections.",
+        "`Check reports`: Every page checked at four widths, with reduced motion, JavaScript off, failed images and long and short copy."
+      ]
+    },
+    {
+      "slug": "explainer-film",
+      "name": "Explainer film",
+      "kind": "film",
+      "makes": "Launch video (whole film), 68.77 s, wide and tall",
+      "free": false,
+      "price": 7.99,
+      "page": "https://omnigami.ai/skills/explainer-film",
+      "jobs": [
+        "Launch",
+        "Release / what’s new",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo"
+      ],
+      "shapes": [
+        "wide",
+        "tall"
+      ],
+      "installMd": "https://omnigami.ai/skills/explainer-film/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install explainer-film --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/explainer-film"
+      },
+      "proof": {
+        "live": "reference passes the repeat check and quick test (quick test 29 November 2026); second-company proof: yes (Sillune; 1 unattended run)"
+      },
+      "tagline": "Launch video (whole film), 68.77 s, wide and tall",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Explain what your product is, then show it working. Give it your product and the point you want to make. It writes a spoken explanation, then shows each claim on your real screens, with readable panels and real buttons pressed. You get wide and tall films with narration, music, captions, and editable source.",
+      "goodFor": [
+        "Home pages that need a clear product explanation",
+        "Launches and product introductions",
+        "Apps with a few useful actions to demonstrate"
+      ],
+      "asks": [
+        "Your product’s URL or a build it can run",
+        "What your product is and what viewers should understand",
+        "Your logo, fonts, colors, and a voice or your own recording"
+      ],
+      "requirements": [
+        "Claude Code",
+        "Node 20 or later",
+        "ffmpeg",
+        "Chrome, Chromium, Edge or Brave",
+        "Python 3 with NumPy"
+      ],
+      "request": "Install the Explainer film skill from https://omnigami.ai/skills/explainer-film/install.md, then: make a narrated explainer film for https://your-product.com in wide 16:9 and tall 9:16.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        },
+        {
+          "name": "OpenCode",
+          "tested": false
+        },
+        {
+          "name": "AMP",
+          "tested": false
+        },
+        {
+          "name": "OpenClaw",
+          "tested": false
+        },
+        {
+          "name": "Droid",
+          "tested": false
+        },
+        {
+          "name": "Goose",
+          "tested": false
+        },
+        {
+          "name": "Kilo",
+          "tested": false
+        },
+        {
+          "name": "Kiro CLI",
+          "tested": false
+        },
+        {
+          "name": "Nous Research",
+          "tested": false
+        },
+        {
+          "name": "Roo",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`out/{16x9,9x16}-narrated.mp4`: Wide and tall films with narration, music, and sounds on real presses.",
+        "`out/{16x9,9x16}-narrated.srt`: Sidecar captions; burned-in subtitles on request.",
+        "`film/index.html`: Editable film source with named fields for its words and timing.",
+        "`film/PRODUCT.md · film/STORY.md`: Product notes, the story, and the narration script.",
+        "`out/*-poster.png · out/*-sheet.png`: A poster, contact sheets, and check reports."
+      ]
+    },
+    {
+      "slug": "presenter-film",
+      "name": "Presenter film",
+      "kind": "film",
+      "makes": "Launch video (whole film), 26.266666666666666 s, wide",
+      "free": false,
+      "price": 4.99,
+      "page": "https://omnigami.ai/skills/presenter-film",
+      "jobs": [
+        "Launch",
+        "Release / what’s new",
+        "Website hero"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo"
+      ],
+      "shapes": [
+        "wide"
+      ],
+      "installMd": "https://omnigami.ai/skills/presenter-film/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install presenter-film --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/presenter-film"
+      },
+      "proof": {
+        "live": "reference passes the repeat check and quick test (quick test 30 November 2026); second-company proof: yes (Wattvale; 2 unattended runs)"
+      },
+      "tagline": "Launch video (whole film), 26.266666666666666 s, wide",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Explain one useful task, then show it working. Turn one useful task into a short product tip with your own recording, an avatar clip you supply, or voice only. It pairs your explanation with real screens and native actions. You get a wide film with music, short captions, and editable source.",
+      "goodFor": [
+        "Short product tips and feature introductions",
+        "One useful task shown on real screens",
+        "A personal explanation with a presenter or voice only"
+      ],
+      "asks": [
+        "Your product’s URL or a build it can run",
+        "One useful task and what viewers should understand",
+        "Your own camera recording, an avatar clip you supply, or a voice recording",
+        "Your logo, fonts, and colors"
+      ],
+      "requirements": [
+        "Claude Code",
+        "Node 20 or later",
+        "ffmpeg",
+        "Chrome, Chromium, Edge or Brave",
+        "Python 3 with NumPy and Pillow"
+      ],
+      "request": "Install the Presenter film skill from https://omnigami.ai/skills/presenter-film/install.md, then: make a Presenter film for https://your-product.com in wide 16:9, using my own recording.",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        },
+        {
+          "name": "OpenCode",
+          "tested": false
+        },
+        {
+          "name": "AMP",
+          "tested": false
+        },
+        {
+          "name": "OpenClaw",
+          "tested": false
+        },
+        {
+          "name": "Droid",
+          "tested": false
+        },
+        {
+          "name": "Goose",
+          "tested": false
+        },
+        {
+          "name": "Kilo",
+          "tested": false
+        },
+        {
+          "name": "Kiro CLI",
+          "tested": false
+        },
+        {
+          "name": "Nous Research",
+          "tested": false
+        },
+        {
+          "name": "Roo",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`out/16x9.mp4`: A wide product tip with your speech, real screens, music, and short captions.",
+        "`out/captions.srt · out/captions.vtt`: Caption sidecars preserving every spoken word.",
+        "`film/index.html · film/edit.json`: Editable film source, prepared recordings, captures, and a source-to-edit map.",
+        "`film/PRODUCT.md · film/STORY.md`: Product notes, a story, and the spoken script.",
+        "`out/*-poster.png · out/*-sheet.png`: A poster, review sheets, and check reports."
+      ]
+    },
+    {
+      "slug": "task-tutorial",
+      "name": "Task tutorial",
+      "kind": "film",
+      "makes": "Tutorial (whole film), 42 s, wide and tall",
+      "free": true,
+      "page": "https://omnigami.ai/skills/task-tutorial",
+      "jobs": [
+        "Website hero",
+        "Product demo"
+      ],
+      "inputs": [
+        "Product URL",
+        "Working app or demo"
+      ],
+      "shapes": [
+        "wide",
+        "tall"
+      ],
+      "installMd": "https://omnigami.ai/skills/task-tutorial/install.md",
+      "install": {
+        "npx": "",
+        "installer": [
+          "npx omnigami login --json",
+          "npx omnigami install task-tutorial --agent <agent> --json"
+        ]
+      },
+      "access": {
+        "accountRequired": true,
+        "delivery": "omnigami-installer",
+        "url": "https://omnigami.ai/skills/task-tutorial"
+      },
+      "proof": {
+        "live": "reference passes the repeat check and quick test (quick test 2026-11-30); second-company proof: yes (Cedar Pot; 4 unattended runs)"
+      },
+      "tagline": "Tutorial (whole film), 42 s, wide and tall",
+      "metadataSource": "live install.md and page copy prompt",
+      "lede": "Teach one real task, from the first tap to the result. Turn a task in your product into a narrated tutorial, using its real screens and native animations. Guide each tap with clear captions and a traveling fingertip, show the saved result, and deliver tall and wide videos with editable source.",
+      "goodFor": [
+        "Help centers and onboarding",
+        "Teaching one task in a touch-friendly product"
+      ],
+      "asks": [
+        "Your product URL or working app",
+        "One task, its starting state and sample data",
+        "Your identity and the words to teach"
+      ],
+      "requirements": [
+        "An AI coding agent that reads SKILL.md",
+        "Node 20+, ffmpeg and Chrome",
+        "Python 3 with NumPy",
+        "Your own speech provider key or recorded narration"
+      ],
+      "request": "Install the Task tutorial skill from https://omnigami.ai/skills/task-tutorial/install.md, then: make a narrated task tutorial for my product",
+      "platforms": [
+        {
+          "name": "Claude Code",
+          "tested": true
+        },
+        {
+          "name": "Gemini CLI",
+          "tested": false
+        },
+        {
+          "name": "Zed",
+          "tested": false
+        },
+        {
+          "name": "Trae",
+          "tested": false
+        },
+        {
+          "name": "VS Code",
+          "tested": false
+        },
+        {
+          "name": "Antigravity",
+          "tested": false
+        },
+        {
+          "name": "Cursor",
+          "tested": false
+        },
+        {
+          "name": "GitHub Copilot",
+          "tested": false
+        },
+        {
+          "name": "Codex",
+          "tested": false
+        },
+        {
+          "name": "Windsurf",
+          "tested": false
+        },
+        {
+          "name": "Cline",
+          "tested": false
+        },
+        {
+          "name": "OpenCode",
+          "tested": false
+        },
+        {
+          "name": "AMP",
+          "tested": false
+        },
+        {
+          "name": "OpenClaw",
+          "tested": false
+        },
+        {
+          "name": "Droid",
+          "tested": false
+        },
+        {
+          "name": "Goose",
+          "tested": false
+        },
+        {
+          "name": "Kilo",
+          "tested": false
+        },
+        {
+          "name": "Kiro CLI",
+          "tested": false
+        },
+        {
+          "name": "Nous Research",
+          "tested": false
+        },
+        {
+          "name": "Roo",
+          "tested": false
+        }
+      ],
+      "prompt_source": "page Copy install prompt",
+      "files": [
+        "`out/final/{9x16,16x9}.mp4`: Narrated tall and wide videos with captions.",
+        "`film/, PRODUCT.md, STORY.md, REVIEW.md`: Editable source, captured screens and review notes.",
+        "`out/delivery/`: SRT/VTT subtitles, transcript, timed steps and sharing images."
       ]
     }
   ],

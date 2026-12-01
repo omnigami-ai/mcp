@@ -12,7 +12,7 @@ test('live table matches published slugs, price and install lines', () => {
     const old = snapshot.skills.find((p) => p.slug === s.slug);
     for (const key of ['name','free','price','makes']) assert.equal(s[key], old[key]);
     assert.equal(s.install.npx, old.install.npx);
-    assert.ok(s.shapes.length);
+    if (s.kind !== 'web') assert.ok(s.shapes.length); // websites are responsive pages, with no video shape
   }
 });
 test('live changes win: price, removal, additions, availability', () => {
@@ -62,7 +62,7 @@ test('invalid slugs, schema and malformed table are rejected', () => {
 test('page attributes decode exact prompt text, paid Ask is the fallback', () => {
   const row = snapshot.skills.find((s) => s.slug === 'device-film');
   const ask = row.request.split(', then: ')[1];
-  const md = `# Install ${row.name}\n\nDescription\n\nSkill page: ${row.page}\n## Requirements\n- Node\n## Install\n${row.install.npx}\n## Then\nAsk: "${ask.charAt(0).toUpperCase() + ask.slice(1)}"\n\n- URL\n## What it makes\n- file\n`;
+  const md = `# Install ${row.name}\n\nDescription\n\nSkill page: ${row.page}\n## Requirements\n- Node\n## Install\nRun \`npx omnigami login --json\`. Then run \`npx omnigami install ${row.slug} --agent <agent> --json\`.\n## Then\nAsk: "${ask.charAt(0).toUpperCase() + ask.slice(1)}"\n\n- URL\n## What it makes\n- file\n`;
   const html = `<div class="runs"><span data-tip="Claude Code"></span><span data-tip="Cursor"></span></div><button data-copy="${row.request.replaceAll('&','&amp;').replaceAll('"','&quot;')}">`;
   assert.equal(parseDetails(md, html, row).request, row.request);
   assert.equal(parseDetails(md, html.split('<button')[0], row).request, row.request);
@@ -74,13 +74,15 @@ test('live free tool removals are respected', async () => {
   const c=new Catalogue(snapshot,{fetchImpl:async()=>response(noTools)});
   assert.deepEqual((await c.list()).tools,[]);
 });
-test('a free skill needs an account: no open command, installer steps from its install page', () => {
+test('every skill needs an account: no open command, installer steps from its install page', () => {
   const rows = parseTable(llms, snapshot);
   const row = rows.find((s) => s.slug === 'product-film');
   assert.equal(row.install.npx, '');
   assert.deepEqual(row.access, { accountRequired: true, delivery: 'omnigami-installer', url: row.page });
-  assert.equal(rows.find((s) => s.slug === 'device-film').access, undefined);
-  for (const s of rows.filter((r) => r.free)) assert.equal(s.install.npx, '');
+  // Pro skills install through the omnigami installer too (no GitHub route since 2026-11-21)
+  const pro = rows.find((s) => s.slug === 'device-film');
+  assert.deepEqual(pro.access, { accountRequired: true, delivery: 'omnigami-installer', url: pro.page });
+  for (const s of rows) assert.equal(s.install.npx, '');
   const page = (install) => `# Install ${row.name}\n\nDescription\n\nSkill page: ${row.page}\n## Requirements\n- Node\n## Install\n${install}\n## Then\nAsk: "Make a launch video for https://your-product.com"\n\n- URL\n## What it makes\n- file\n`;
   const html = '<div class="runs"><span data-tip="Claude Code"></span></div>';
   const details = parseDetails(page('Free with an account. Run `npx omnigami login --json`. Then run `npx omnigami install product-film --agent <agent> --json`.'), html, row);
@@ -88,7 +90,10 @@ test('a free skill needs an account: no open command, installer steps from its i
   // an install page that still shows an old open command, or another skill's command, is not trusted
   assert.throws(() => parseDetails(page('npx skills add omnigami-ai/product-film'), html, row), /Installer steps missing/);
   assert.throws(() => parseDetails(page('Run `npx omnigami login`. Then `npx omnigami install other-skill`.'), html, row), /Installer steps missing/);
-  // a paid row can never be marked as a free-account install
+  // a paid row can never be marked as a free-account install, and an old open command is never trusted
   const paid = llms.split('\n').find((l) => l.startsWith('| device-film |'));
-  assert.throws(() => parseTable(llms.replace(paid, paid.replace(/\| `\/plugin install[^|]*\|/, '| [Install with a free account](https://omnigami.ai/skills/device-film/install.md) |')), snapshot), /Unknown live install command/);
+  const account = '[Install with your omnigami account](https://omnigami.ai/skills/device-film/install.md)';
+  assert.ok(paid.includes(account));
+  assert.throws(() => parseTable(llms.replace(paid, paid.replace(account, '[Install with a free account](https://omnigami.ai/skills/device-film/install.md)')), snapshot), /Unknown live install command/);
+  assert.throws(() => parseTable(llms.replace(paid, paid.replace(account, '`npx skills add omnigami-ai/device-film`')), snapshot), /Unknown live install command/);
 });

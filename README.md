@@ -36,6 +36,10 @@ claude mcp add --scope project --transport stdio omnigami -- npx -y @omnigami-ai
 claude mcp list
 ```
 
+Or install the [omnigami plugin](https://github.com/omnigami-ai/marketplace), which bundles this server with a
+skill that installs the recommended skill: `/plugin marketplace add omnigami-ai/marketplace`, then
+`/plugin install omnigami@omnigami-ai`.
+
 **Cursor:** merge the same `mcpServers` JSON into `.cursor/mcp.json` in the
 project, then enable the server in Cursor's MCP settings. For a global setup use
 `~/.cursor/mcp.json`.
@@ -56,14 +60,14 @@ Claude Code's tested status from other listed agents.
 
 | Tool | Inputs | Result |
 | --- | --- | --- |
-| `search_skills` | `query`, optional `kind` (`film`, `shot`, `images`, `deck`) and boolean `free` | Up to eight matching skills, outputs, USD prices and pages |
-| `get_skill` | `slug` | Inputs, requirements, install prompt, how to install (a Pro skill's command, or a free skill's account installer steps) and agent platforms |
+| `search_skills` | `query`, optional `kind` (`film`, `shot`, `images`, `deck`, `web`) and boolean `free` | Up to eight matching skills, outputs, USD prices and pages |
+| `get_skill` | `slug` | Inputs, requirements, install prompt, the omnigami installer's steps and agent platforms |
 | `recommend` | `job`, optional `product_url` | One pick with reasons and a conditional alternative, a free tool, no match, or a clarification |
 
 For example, ask your agent: “Find a free launch-video skill for my working web
 app, wide for our website.” Describe the destination, shapes, input access,
 budget, theme and owned skills. A general launch defaults to free Product film.
-Paid picks explain the price and purchase/GitHub access requirements. No bundles
+Pro picks explain the price and that the purchase must be on the same account. No bundles
 are promoted. Two deliverables ask which comes first and name both choices.
 
 Version one uses deterministic English routing. The host should inspect the
@@ -86,13 +90,13 @@ Free-page prompts come from the site's Copy install prompt. Paid pages omit
 that button, so their public install.md Ask line is wrapped in the site's same
 prompt format; `prompt_source` identifies this fallback.
 
-The MCP server needs no account. Installing a free skill requires a free omnigami
-account and browser approval through the omnigami installer (`npx omnigami`): the
-server passes on the skill's install prompt and the installer's steps, and never
-signs in or approves for anyone. Pro skills install after purchase, through the
-buyer's GitHub account.
+The MCP server needs no account. Every skill installs through the omnigami
+installer (`npx omnigami`) on a signed-in account with browser approval: free
+skills need a free account, Pro skills the purchase, pass or monthly plan on that
+account. The server passes on the skill's install prompt and the installer's
+steps, and never signs in or approves for anyone.
 
-The bundle contains 42 public skills, checked on 2026-11-20. No keys, accounts,
+The bundle contains 60 public skills, checked on 2026-12-01. No keys, accounts,
 analytics or runtime disk cache. Jobs and product URLs are never sent to the
 site. `product_url` only fills the returned request. The runtime reads its own
 installed modules/data, never the user's product repo or credentials. Your host

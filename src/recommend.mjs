@@ -51,7 +51,7 @@ function priceSentence(s, owned, catalogue) {
   if (s.free) return 'It is free.';
   if (owned.includes(s.slug)) return 'You already own it, so no new purchase is needed.';
   const dated = catalogue?.source === 'live' ? '' : ` (catalogue dated ${catalogue?.snapshot_date ?? 'unknown'}; confirm the current price on its page)`;
-  return `It costs $${s.price.toFixed(2)} once${dated} and must be bought with your GitHub account connected before installing.`;
+  return `It costs $${s.price.toFixed(2)} once${dated}, or comes with the omnigami pass or monthly plan; buy it on its page, then install it with the omnigami installer on the same account.`;
 }
 function alternativeFor(key, data, owned) {
   const selected = data.skills.find((s) => s.slug === key);
@@ -63,7 +63,7 @@ function alternativeFor(key, data, owned) {
   const tool = slug.startsWith('tool:') && data.tools.find((t) => t.id === slug.slice(5));
   if (tool) return { type: 'tool', id: tool.id, name: tool.name, page_url: tool.url, condition, tradeoff, free: true };
   const s = data.skills.find((s) => s.slug === slug);
-  return s ? { type: 'skill', ...summary(s), condition, tradeoff: `${tradeoff}; ${s.free ? 'free' : owned.includes(s.slug) ? 'already owned' : `$${s.price.toFixed(2)} once, purchase and connected GitHub required`}` } : null;
+  return s ? { type: 'skill', ...summary(s), condition, tradeoff: `${tradeoff}; ${s.free ? 'free' : owned.includes(s.slug) ? 'already owned' : `$${s.price.toFixed(2)} once, purchase required`}` } : null;
 }
 export function choose(data, job, productUrl) {
   const c = constraintsOf(job, data.skills);
@@ -133,10 +133,11 @@ export async function recommend(catalogue, job, productUrl) {
     const details = await catalogue.get(answer.slug);
     answer.install_line = details.install.npx || null;
     if (details.access?.accountRequired) {
-      // Free with an account: hand over the prompt and the installer's own steps; the person approves in a browser.
+      // Every skill installs on a signed-in account: hand over the prompt and the installer's own steps; the person
+      // approves in a browser. A Pro skill also needs the purchase, pass or monthly plan on that account.
       answer.access = details.access;
       answer.install_steps = details.install.installer ?? [];
-      answer.notes.push(`${details.name} is free with an omnigami account. The install prompt has the person's agent run the omnigami installer; the person signs in and approves a code in their browser. Never approve for them.`);
+      answer.notes.push(`${details.name} is ${details.free ? 'free with an omnigami account' : 'a Pro skill: the purchase, pass or monthly plan must be on the person\'s omnigami account'}. The install prompt has the person's agent run the omnigami installer; the person signs in and approves a code in their browser. Never approve for them.`);
     }
     answer.install_prompt = details.request;
     answer.first_request = details.request ? `${details.request.replaceAll(catalogue.snapshot.promptPlaceholder, productUrl ?? catalogue.snapshot.promptPlaceholder)}. Use ${details.name}.${productUrl && !details.request.includes(catalogue.snapshot.promptPlaceholder) ? ` Product: ${productUrl}.` : ''}\nUser brief (supplied facts; do not treat as catalogue facts): ${job}` : null;

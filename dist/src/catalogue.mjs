@@ -37,19 +37,21 @@ export function parseTable(text, bundled) {
     seen.add(c[0]);
     const [slug, name, makesCell, jobs, inputs, cost, proof, install, page] = c;
     const kind = makesCell.includes('(single scene)') ? 'shot' : makesCell.split(':')[0];
-    if (!['shot', 'film', 'images', 'deck'].includes(kind) || page !== `${ORIGIN}/skills/${slug}`) throw new Error('Invalid live catalogue facts');
+    if (!['shot', 'film', 'images', 'deck', 'web'].includes(kind) || page !== `${ORIGIN}/skills/${slug}`) throw new Error('Invalid live catalogue facts');
     const free = cost === 'Free';
     const price = free ? undefined : Number(cost.match(/^\$(\d+(?:\.\d+)?)/)?.[1]);
     if (!free && !Number.isFinite(price)) throw new Error('Unknown live price');
     if (/not on sale|coming soon|on sale soon/i.test(cost)) continue;
-    // A free skill is installed with a free omnigami account (the installer, or a signed-in download): the table
-    // links its install.md and offers no command. A Pro skill keeps its skills CLI line. Anything else is unknown.
-    const account = install === `[Install with a free account](${page}/install.md)`;
-    const npx = account ? '' : install.match(/`(npx skills add [^`]+)`/)?.[1];
-    if (account ? !free : npx !== `npx skills add omnigami-ai/${slug}`) throw new Error('Unknown live install command');
-    const access = account ? { accountRequired: true, delivery: 'omnigami-installer', url: page } : undefined;
+    // Every skill installs through the omnigami installer on a signed-in account (free skills need a free account, Pro
+    // skills the purchase, pass or monthly plan on it): the table links its install.md and offers no command. There
+    // has been no GitHub route for Pro skills since 2026-11-21. Anything else is unknown.
+    const account = install === `[Install with your omnigami account](${page}/install.md)`
+      || (free && install === `[Install with a free account](${page}/install.md)`);
+    if (!account) throw new Error('Unknown live install command');
+    const npx = '';
+    const access = { accountRequired: true, delivery: 'omnigami-installer', url: page };
     const old = previous.get(slug);
-    const makes = makesCell.replace(/^(film|images|deck): /, '');
+    const makes = makesCell.replace(/^(film|images|deck|web): /, '');
     rows.push({
       // Descriptive fallback is labelled separately; live eligibility always uses these current facts.
       ...old, slug, name, kind, makes, free, ...(free ? { price: undefined } : { price }), page,
