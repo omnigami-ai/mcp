@@ -7,6 +7,13 @@ over stdio. It never buys, installs or generates a deliverable.
 On npm as [`@omnigami-ai/mcp`](https://www.npmjs.com/package/@omnigami-ai/mcp) and in the MCP Registry as
 `io.github.omnigami-ai/mcp`. MIT licensed ([LICENSE](LICENSE)).
 
+[![omnigami-ai/mcp MCP server](https://glama.ai/mcp/servers/omnigami-ai/mcp/badges/score.svg)](https://glama.ai/mcp/servers/omnigami-ai/mcp)
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/omnigami-ai/mcp): browse its tools, check its quality
+score and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## Install
 
 Requires Node 20+ and npm. The package starts with:
