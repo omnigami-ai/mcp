@@ -1,0 +1,633 @@
+{
+ "fictional": true,
+ "cases": [
+  {
+   "job": "Output: slide deck a sales rep emails to prospects to read on their own; no presenter. Format: PDF and PowerPoint.",
+   "accept": [
+    "sales-deck"
+   ]
+  },
+  {
+   "job": "Output: one continuous keynote-style launch film, no cuts, for an ordering product where customers order and get a result. Budget: free only.",
+   "accept": [
+    "unfold",
+    "product-film"
+   ]
+  },
+  {
+   "job": "pitch deck for our seed round",
+   "accept": [
+    "pitch-deck"
+   ]
+  },
+  {
+   "job": "Output: App Store preview video for an iPhone app, plus a matching vertical social cut.",
+   "accept": [
+    "app-store-preview"
+   ]
+  },
+  {
+   "job": "we hit 10,000 users!! want a video to celebrate",
+   "accept": [
+    "milestone"
+   ]
+  },
+  {
+   "job": "Output: film that first explains in voiceover what our product is, then proves each claim on real screens. Captions, wide and tall.",
+   "accept": [
+    "explainer-film"
+   ]
+  },
+  {
+   "job": "help with marketing",
+   "accept": [
+    "clarify"
+   ]
+  },
+  {
+   "job": "white calm website for our home energy app, product shown big in its world",
+   "accept": [
+    "terrain-white-site"
+   ]
+  },
+  {
+   "job": "want our site to open on a window at dusk, soft serif, photos fading as u scroll",
+   "accept": [
+    "twilight-window-site"
+   ]
+  },
+  {
+   "job": "apple-style hardware launch video, our app on a macbook and iphone",
+   "accept": [
+    "device-film"
+   ]
+  },
+  {
+   "job": "animate our logo, we have the svg",
+   "accept": [
+    "android-style-logo-reveal",
+    "end-card"
+   ]
+  },
+  {
+   "job": "Output: website for a hobby app with a colorful brand. Layout: soft color tiles with short promises around the real screens. Theme: light.",
+   "accept": [
+    "modular-color-site"
+   ]
+  },
+  {
+   "job": "quick og image from a screenshot, i just need the one",
+   "accept": [
+    "tool:og-image-maker",
+    "share-cards"
+   ]
+  },
+  {
+   "job": "put this one screenshot on a laptop",
+   "accept": [
+    "tool:device-mockup-maker",
+    "device-mockups"
+   ]
+  },
+  {
+   "job": "short reel of our whole range, one item per beat, we have nice photos of each",
+   "accept": [
+    "product-reel"
+   ]
+  },
+  {
+   "job": "Output: wide and tall PNG hero art of a dark-theme phone app on a phone, lit moodily by its own screen. Destination: landing page.",
+   "accept": [
+    "screen-lit-mockups"
+   ]
+  },
+  {
+   "job": "i want a really loud website, giant headlines, bright colour",
+   "accept": [
+    "bold-type-product-site",
+    "bold-red-startup-site",
+    "color-field-product-site"
+   ]
+  },
+  {
+   "job": "Output: animated flow diagram showing how a request moves through our product across four panels, for the README.",
+   "accept": [
+    "flow-diagram"
+   ]
+  },
+  {
+   "job": "launching next week, need carousels, story images and profile headers that all match",
+   "accept": [
+    "launch-kit"
+   ]
+  },
+  {
+   "job": "launch film that looks like a magazine collage, with our real app in it",
+   "accept": [
+    "collage-film"
+   ]
+  },
+  {
+   "job": "launch video for my cli tool, show the actual commands",
+   "accept": [
+    "terminal-film"
+   ]
+  },
+  {
+   "job": "our iphone app update changed everything, the store screenshots are stale now",
+   "accept": [
+    "app-store-screenshots"
+   ]
+  },
+  {
+   "job": "need a launch video for my app",
+   "accept": [
+    "product-film"
+   ]
+  },
+  {
+   "job": "Output: an 8-page LinkedIn carousel teaching how to complete one task with our app.",
+   "accept": [
+    "how-to-carousel"
+   ]
+  },
+  {
+   "job": "Output: short looping clip of a newly shipped feature, to embed in the changelog page and docs.",
+   "accept": [
+    "changelog-clips"
+   ]
+  },
+  {
+   "job": "add voiceover and spanish subtitles to the film i made with your product film skill",
+   "accept": [
+    "voice-subtitle-pack"
+   ]
+  },
+  {
+   "job": "write a weekly email newsletter for our subscribers",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "my links look blank when shared, i want preview images for every page on the site",
+   "accept": [
+    "share-cards",
+    "tool:og-image-maker"
+   ]
+  },
+  {
+   "job": "turn one customers story into a few slides we can show prospects",
+   "accept": [
+    "case-study-deck"
+   ]
+  },
+  {
+   "job": "make screenshots for our app store listing",
+   "accept": [
+    "app-store-screenshots"
+   ]
+  },
+  {
+   "job": "Output: reel showing real prompts typed into a bar and the images our AI generator made from them.",
+   "accept": [
+    "prompt-reel"
+   ]
+  },
+  {
+   "job": "Output: images pointing out three features on one screenshot. Destination: social and docs.",
+   "accept": [
+    "tool:screenshot-callout-maker"
+   ]
+  },
+  {
+   "job": "Output: a launch video in a cut-paper, stop-motion style using our real product screens. Destination: X and LinkedIn.",
+   "accept": [
+    "cutout-film"
+   ]
+  },
+  {
+   "job": "build me a website for my saas, keep it free",
+   "accept": [
+    "light-blue-saas-site",
+    "quiet-rail-docs-site",
+    "warm-rounded-app-site"
+   ]
+  },
+  {
+   "job": "Output: website for a small ceramics shop. Show the pieces with a plain price list. Destination: desktop and phone.",
+   "accept": [
+    "spiral-catalog-site",
+    "black-serif-luxury-site",
+    "photo-glass-product-site"
+   ]
+  },
+  {
+   "job": "slides for me to present live while walking through the product, with talking points",
+   "accept": [
+    "product-deck"
+   ]
+  },
+  {
+   "job": "Output: a full marketing website. Theme: dark. Budget: free only, no paid skills.",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "Output: a marketing website for a SaaS product. Theme: dark. Destination: web. Budget: prefer free.",
+   "accept": [
+    "night-shift-saas-site",
+    "dark-technical-product-site",
+    "black-stage-product-site",
+    "after-dark-product-site"
+   ]
+  },
+  {
+   "job": "Output: ad for a range of three canned drinks with illustrated labels, ingredients drawn on screen. Destination: Instagram.",
+   "accept": [
+    "illustrated-ad"
+   ]
+  },
+  {
+   "job": "Output: launch video for an AI chat product: one typed request, one satisfying answer. Destination: social. Budget: prefer free.",
+   "accept": [
+    "chat-launch",
+    "question-film",
+    "product-film"
+   ]
+  },
+  {
+   "job": "Output: narrated how-to video for our help center showing one task in our mobile app, tall and wide. Budget: free.",
+   "accept": [
+    "task-tutorial"
+   ]
+  },
+  {
+   "job": "can you edit my podcast episode and clean up the audio",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "Output: website for a health tracking phone app used by patients. Tone: calm, trustworthy. Theme: light.",
+   "accept": [
+    "calm-health-app-site"
+   ]
+  },
+  {
+   "job": "Output: product website whose centerpiece is our series of hourly air quality readings, exported as CSV with times and units.",
+   "accept": [
+    "radial-chart-site"
+   ]
+  },
+  {
+   "job": "we just added french german and japanese, make a video announcing it",
+   "accept": [
+    "language-launch"
+   ]
+  },
+  {
+   "job": "turn our changelog into a release video",
+   "accept": [
+    "whats-new",
+    "changelog-clips"
+   ]
+  },
+  {
+   "job": "i need a pitch deck and also a website",
+   "accept": [
+    "clarify"
+   ]
+  },
+  {
+   "job": "i screen recorded our app on my phone, make it look nice for tiktok",
+   "accept": [
+    "recording-film"
+   ]
+  },
+  {
+   "job": "Output: closing card with logo, web address and QR code to append to an existing video.",
+   "accept": [
+    "end-card"
+   ]
+  },
+  {
+   "job": "interactive-ish demo on our homepage so visitors see the app working, can pause it",
+   "accept": [
+    "live-demo"
+   ]
+  },
+  {
+   "job": "preview video for the apple app store",
+   "accept": [
+    "app-store-preview"
+   ]
+  },
+  {
+   "job": "can you make a video announcing our new product",
+   "accept": [
+    "product-film"
+   ]
+  },
+  {
+   "job": "edit the footage from my sisters wedding into a highlight reel",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "Output: website for a high-end furniture studio. Mood: luxury, refined, dark.",
+   "accept": [
+    "black-serif-luxury-site"
+   ]
+  },
+  {
+   "job": "little gifs-like clips of each thing we fixed this week for the changelog",
+   "accept": [
+    "changelog-clips"
+   ]
+  },
+  {
+   "job": "need an online shop page for our hot sauce, we have great photos",
+   "accept": [
+    "photo-glass-product-site",
+    "spiral-catalog-site"
+   ]
+  },
+  {
+   "job": "i want to record myself explaining a feature and mix it with the app screens",
+   "accept": [
+    "presenter-film"
+   ]
+  },
+  {
+   "job": "our app speaks 6 new langauges now, show it off",
+   "accept": [
+    "language-launch"
+   ]
+  },
+  {
+   "job": "Output: website with big photographs in an offset image mosaic and quiet pages, keeping our product screens prominent.",
+   "accept": [
+    "daylight-photo-site"
+   ]
+  },
+  {
+   "job": "Output: one PNG of a single screenshot framed on a phone. Budget: free. No app access, only the image.",
+   "accept": [
+    "tool:device-mockup-maker"
+   ]
+  },
+  {
+   "job": "Output: a coordinated launch campaign of social images (carousels, story, feed, link previews). No video.",
+   "accept": [
+    "launch-kit"
+   ]
+  },
+  {
+   "job": "short punchy teaser, \"send it. get paid.\" type phrases with the app doing each",
+   "accept": [
+    "verb-sting",
+    "verb-film"
+   ]
+  },
+  {
+   "job": "we need a docs looking site for our api thing, light, no budget",
+   "accept": [
+    "quiet-rail-docs-site"
+   ]
+  },
+  {
+   "job": "Output: free launch video for a search assistant where the user asks for something and results appear as cards.",
+   "accept": [
+    "chat-launch"
+   ]
+  },
+  {
+   "job": "make something cool for us",
+   "accept": [
+    "clarify"
+   ]
+  },
+  {
+   "job": "need app store screenshots plus a fundraising deck, one skill?",
+   "accept": [
+    "clarify"
+   ]
+  },
+  {
+   "job": "need a twitter header and linkedin cover made from my screenshot",
+   "accept": [
+    "tool:og-image-maker",
+    "launch-kit"
+   ]
+  },
+  {
+   "job": "can u turn our ios screens into those captioned pics for the store, like 8 of them",
+   "accept": [
+    "app-store-screenshots"
+   ]
+  },
+  {
+   "job": "animate how an order flows from checkout to delivery across our screens",
+   "accept": [
+    "flow-diagram",
+    "journey-film",
+    "walkthrough-film"
+   ]
+  },
+  {
+   "job": "Output: presentation for a speaker to deliver a live product demo, following one workflow.",
+   "accept": [
+    "product-deck"
+   ]
+  },
+  {
+   "job": "launch video for our ai agent, show it actually doing a job start to finish. quality over price",
+   "accept": [
+    "chat-launch",
+    "assistant-film",
+    "statement-film"
+   ]
+  },
+  {
+   "job": "Output: website for a startup. Theme: loud red, condensed headlines. Destination: web.",
+   "accept": [
+    "bold-red-startup-site"
+   ]
+  },
+  {
+   "job": "we sell candles, have a photo of the workshop and a close up of the wax, plus an ordering app. tall video?",
+   "accept": [
+    "lifestyle-film"
+   ]
+  },
+  {
+   "job": "Output: animated logo reveal built from the mark, followed by the tagline and lockup.",
+   "accept": [
+    "android-style-logo-reveal"
+   ]
+  },
+  {
+   "job": "Output: subtitle files and narration in nine languages for a finished film produced by these film skills.",
+   "accept": [
+    "voice-subtitle-pack"
+   ]
+  },
+  {
+   "job": "Output: a consistent set of Open Graph images for docs, pricing and blog pages, wired into the site repo. Budget: free.",
+   "accept": [
+    "share-cards"
+   ]
+  },
+  {
+   "job": "Output: website for a SaaS product. Look: airy, thin display type, lots of white space, sculpted relief behind the screens. Paid is fine.",
+   "accept": [
+    "flowing-color-saas-site"
+   ]
+  },
+  {
+   "job": "investor deck, we are raising a series A",
+   "accept": [
+    "pitch-deck"
+   ]
+  },
+  {
+   "job": "sales deck people can forward around internally",
+   "accept": [
+    "sales-deck"
+   ]
+  },
+  {
+   "job": "Output: polished video from an existing screen recording of a mobile app. Input: the recording only, no app access.",
+   "accept": [
+    "recording-film"
+   ]
+  },
+  {
+   "job": "site that reads like a magazine, blue, big serif, b2b tool",
+   "accept": [
+    "editorial-blue-saas-site"
+   ]
+  },
+  {
+   "job": "tutoral video showing new users how to make their first invoice on the phone app",
+   "accept": [
+    "task-tutorial"
+   ]
+  },
+  {
+   "job": "Output: exploded view video of a hardware product from accurate 3D models of its internal parts.",
+   "accept": [
+    "exploded-view-film"
+   ]
+  },
+  {
+   "job": "Output: launch film for a developer tool whose interface is a command line. Theme: any. Budget: paid is fine.",
+   "accept": [
+    "terminal-film"
+   ]
+  },
+  {
+   "job": "app store screenshots pls, we launch our ios app soon",
+   "accept": [
+    "app-store-screenshots"
+   ]
+  },
+  {
+   "job": "show one task on our real screens with a big cursor and camera zooming around",
+   "accept": [
+    "cursor-camera"
+   ]
+  },
+  {
+   "job": "dark mode website for our developer tool, engineered looking",
+   "accept": [
+    "dark-technical-product-site",
+    "black-stage-product-site"
+   ]
+  },
+  {
+   "job": "big bold typography launch vid, cuts on the beat, free if poss",
+   "accept": [
+    "headline-film"
+   ]
+  },
+  {
+   "job": "Output: a launch video for a web application. No style preference. Destination: YouTube and landing page. Budget: prefer free.",
+   "accept": [
+    "product-film"
+   ]
+  },
+  {
+   "job": "instagram carousel teaching people how to use one feature",
+   "accept": [
+    "how-to-carousel"
+   ]
+  },
+  {
+   "job": "Output: feature images highlighting separate parts of one screenshot. Input: a single PNG. Budget: free.",
+   "accept": [
+    "tool:screenshot-callout-maker"
+   ]
+  },
+  {
+   "job": "Output: a 3,000-word SEO blog article about productivity. Destination: company blog.",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "Output: a release-notes video for version 3.2, one line and one demonstration per change. Budget: free.",
+   "accept": [
+    "whats-new",
+    "changelog-clips"
+   ]
+  },
+  {
+   "job": "free website for my little app, i dont care what it looks like",
+   "accept": [
+    "light-blue-saas-site",
+    "warm-rounded-app-site",
+    "quiet-rail-docs-site"
+   ]
+  },
+  {
+   "job": "Output: a fundraising presentation. Budget: free only.",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "free dark themed website plz",
+   "accept": [
+    "none"
+   ]
+  },
+  {
+   "job": "Output: celebratory social video for passing one million messages sent. Budget: free.",
+   "accept": [
+    "milestone"
+   ]
+  },
+  {
+   "job": "laptop and phone together on a soft studio background with our actual screens",
+   "accept": [
+    "device-mockups"
+   ]
+  },
+  {
+   "job": "Output: a short square looping video of one task, a single shape morphing from button to confirmation.",
+   "accept": [
+    "ui-morph"
+   ]
+  },
+  {
+   "job": "end screen for my youtube videos with logo n url",
+   "accept": [
+    "end-card"
+   ]
+  }
+ ]
+}

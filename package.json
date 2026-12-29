@@ -1,7 +1,7 @@
 {
   "name": "@omnigami-ai/mcp",
-  "version": "0.1.4",
-  "description": "Read-only local MCP server for omnigami's public skill catalogue",
+  "version": "0.1.5",
+  "description": "Read-only local MCP server for omnigami's public skill catalog",
   "license": "MIT",
   "type": "module",
   "engines": {

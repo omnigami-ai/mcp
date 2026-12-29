@@ -13,6 +13,7 @@ const bullets = (s) => s.split(/\r?\n/).filter((l) => l.startsWith('- ')).map((l
 export function parseTools(text) {
   const block = section(text, 'Free tools');
   return [...block.matchAll(/^- \[([^\]]+)\]\((https:\/\/omnigami\.ai\/tools\/([a-z0-9-]+))\): (.+)$/gm)]
+    .filter(([, , , id]) => id !== 'mcp') // this server, listed there for agents
     .map(([, name, url, id, makes]) => ({ id, name, url, makes, free: true }));
 }
 const platformsOf = (html) => {
@@ -150,13 +151,13 @@ export class Catalogue {
         const text = await publicGet(LLMS, this);
         skills = parseTable(text, this.snapshot); tools = parseTools(text); source = 'live';
       }
-      catch { notes.push('The live catalogue was unreachable or its format changed.'); }
+      catch { notes.push('The live catalog was unreachable or its format changed.'); }
     }
-    if (source === 'snapshot') notes.push(`From omnigami's catalogue as of ${this.snapshot.generated}; confirm availability and price on the skill page before buying or installing.`);
+    if (source === 'snapshot') notes.push(`From omnigami's catalog as of ${this.snapshot.generated}; confirm availability and price on the skill page before buying or installing.`);
     if (source === 'live') {
       const before = this.snapshot.skills.map(({ slug, name, free, price, makes, install }) => ({ slug, name, free, price, makes, install }));
       const after = skills.map(({ slug, name, free, price, makes, install }) => ({ slug, name, free, price, makes, install }));
-      if (JSON.stringify(before) !== JSON.stringify(after)) notes.push(`The bundled catalogue dated ${this.snapshot.generated} was older; I used the live list instead.`);
+      if (JSON.stringify(before) !== JSON.stringify(after)) notes.push(`The bundled catalog dated ${this.snapshot.generated} was older; I used the live list instead.`);
     }
     this.loadedAt = Date.now();
     this.current = { skills, tools, contact: this.snapshot.contact,

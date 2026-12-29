@@ -38,7 +38,7 @@ for (const [job, status] of [
 ]) test(`hard constraint: ${job}`, async () => assert.equal((await recommend(new Catalogue(snapshot, { offline: true }), job)).status, status));
 test('offline paid reason dates the unverified price', async () => {
   const answer=await recommend(new Catalogue(snapshot,{offline:true}),'Make an App Store video from my working app, budget $5');
-  assert.ok(answer.reasons.includes(`catalogue dated ${snapshot.generated}; confirm the current price on its page`));
+  assert.ok(answer.reasons.includes(`catalog dated ${snapshot.generated}; confirm the current price on its page`));
 });
 test('a named still skill cannot satisfy a video job', async () => {
   const answer=await recommend(new Catalogue(snapshot,{offline:true}),'Use App Store screenshots. I need an App Store video, not a screenshot set.');

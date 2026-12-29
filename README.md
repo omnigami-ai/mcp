@@ -69,7 +69,7 @@ Claude Code's tested status from other listed agents.
 | --- | --- | --- |
 | `search_skills` | `query`, optional `kind` (`film`, `shot`, `images`, `deck`, `web`) and boolean `free` | Up to eight matching skills, outputs, USD prices and pages |
 | `get_skill` | `slug` | Inputs, requirements, install prompt, the omnigami installer's steps and agent platforms |
-| `recommend` | `job`, optional `product_url` | One pick with reasons and a conditional alternative, a free tool, no match, or a clarification |
+| `recommend` | `job`, optional `product_url`, `deliverable` and `site_look` | One pick with reasons and a conditional alternative, a free tool, no match, or a clarification |
 
 For example, ask your agent: “Find a free launch-video skill for my working web
 app, wide for our website.” Describe the destination, shapes, input access,
@@ -77,7 +77,9 @@ budget, theme and owned skills. A general launch defaults to free Product film.
 Pro picks explain the price and that the purchase must be on the same account. No bundles
 are promoted. Two deliverables ask which comes first and name both choices.
 
-Version one uses deterministic English routing. The host should inspect the
+Your agent names the kind of work from a fixed list (`deliverable`, and
+`site_look` for a website); without it, the server matches the wording of `job`
+by fixed English rules. The host should inspect the
 user's authorized product material and pass a self-contained brief. The server
 does not inspect product URLs, verify screens or infer business facts. Complex
 implications and negations still need host judgment. Recording-only phone films
@@ -103,7 +105,7 @@ skills need a free account, Pro skills the purchase, pass or monthly plan on tha
 account. The server passes on the skill's install prompt and the installer's
 steps, and never signs in or approves for anyone.
 
-The bundle contains 60 public skills, checked on 2026-12-01. No keys, accounts,
+The bundle contains 68 public skills and three free browser tools, checked on 2026-12-29. No keys, accounts,
 analytics or runtime disk cache. Jobs and product URLs are never sent to the
 site. `product_url` only fills the returned request. The runtime reads its own
 installed modules/data, never the user's product repo or credentials. Your host

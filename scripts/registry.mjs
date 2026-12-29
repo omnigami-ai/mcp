@@ -7,7 +7,7 @@ const pkg = JSON.parse(await readFile(new URL('package.json', base), 'utf8'));
 export const schemaUrl = 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json';
 const file = new URL('publishing/server.json', base);
 if (process.argv.includes('--generate')) {
-  const server = { $schema: schemaUrl, name: pkg.mcpName, description: 'Find omnigami skills: public catalogue search, install instructions and free-first recommendations.',
+  const server = { $schema: schemaUrl, name: pkg.mcpName, description: 'Find omnigami skills: public catalog search, install instructions and free-first recommendations.',
     repository: { url: 'https://github.com/omnigami-ai/mcp', source: 'github' }, version: pkg.version,
     packages: [{ registryType: 'npm', identifier: pkg.name, version: pkg.version, transport: { type: 'stdio' } }] };
   await writeFile(file, JSON.stringify(server, null, 2) + '\n');

@@ -43,7 +43,7 @@ test('refresh is coalesced, cached, and declares an older bundle', async () => {
   const c = new Catalogue(snapshot, { fetchImpl: async () => { calls++; return response(llms.replace('$7.99 once', '$8.99 once')); } });
   const results = await Promise.all([c.list(), c.list(), c.list()]);
   assert.equal(calls, 1); assert.equal(results[0].catalogue.source, 'live');
-  assert.match(results[0].catalogue.notes.join(), /bundled catalogue dated .* was older/);
+  assert.match(results[0].catalogue.notes.join(), /bundled catalog dated .* was older/);
   await c.list(); assert.equal(calls, 1);
 });
 test('public GET rejects arbitrary hosts, account paths and redirects; limits size', async () => {
